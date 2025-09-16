@@ -1,0 +1,7 @@
+{
+  "name": "Clinix VCare AI",
+  "description": "An AI-powered healthcare assistant to answer your health questions and provide useful medical information.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
